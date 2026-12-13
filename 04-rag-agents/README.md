@@ -12,3 +12,8 @@
 - Multi-step workflows
 - Guardrails
 
+
+## Google FDE Interview Bundle
+https://tobiweissmann.gumroad.com/l/gjfkao
+
+DISCOUNT CODE: GOOGLE_FDE_50
